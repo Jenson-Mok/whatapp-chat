@@ -1,0 +1,16 @@
+{
+  "catalog": {
+    "name": "Main product catalog",
+    "filename": "catalog.pdf",
+    "path": "assets/catalogs/catalog.pdf",
+    "kind": "catalog",
+    "when": "general product range or an explicit catalog request"
+  },
+  "local_case": {
+    "name": "Local project case study",
+    "filename": "case-study.pdf",
+    "path": "assets/cases/case-study.pdf",
+    "kind": "case_study",
+    "when": "the customer asks for completed projects or local references"
+  }
+}

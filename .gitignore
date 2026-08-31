@@ -1,0 +1,44 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Credentials and WhatsApp session stores
+*_key.txt
+*.db
+*.db-*
+LOCK
+HEARTBEAT
+.send.sock
+auth-backups/
+media/
+
+# Customer data and runtime state
+ai_inbox*.json
+lead_memory*.json
+wa_autoreply_state*.json
+unattended_followups.json
+health*.json
+engine_alert.json
+wa_alert*.txt
+*.log
+*.log.*
+*.lock
+
+# Local/private assets and generated work
+assets/
+*.pdf
+*.mp4
+*.mov
+*.backup*
+*.before-*
+.workbuddy/
+.modlens_work/
+.snapshot-*/
+tests/test-tmp/
+
+# Local production config; commit the example only
+wa_autoreply_config.json
+sop_prompt.txt
+materials.json
